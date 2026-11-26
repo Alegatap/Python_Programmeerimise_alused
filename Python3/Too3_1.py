@@ -1,3 +1,4 @@
+
 while True:
     valik=input("Vali ülesanne: ")
     print()
@@ -57,6 +58,7 @@ while True:
                 i+=1
             print("Negatiiv arvu summa: ", summa)
         except: print("sissesta ainult arvud")
+
     elif valik=="6":
         while True:
             try:
@@ -79,19 +81,22 @@ while True:
                 i+=1
             except: print("sissesta ainult arvud")
         print(f"{negkogus} negatiivne arvud,{poskogus} positiivne arvud, {nullkogus} nullid ")
-        print()
+ 
     elif valik== "7":
         while True:
             try:
                 A=int(input("Sissesta arv A: "))
                 B=int(input("Sissesta arv B: "))
                 K=int(input("Sissesta arv K: "))
+                while K == 0: 
+                    print("K=0 ei sobi")
+                    K=int(input("Sissesta arv K: "))
                 break
             except: print("sissesta ainult taisarv") 
             if A>B:
                 A,B=B,A
                 print("A peab olema väiksem või võrdne B, vahetame need")
-        print(f"Arvud range on [{A},{B}], mis on jagatud {K}-ga")
+        print(f"Arvud range on [{A},{B}], mis on jagatud {K}-ga: ")
         for i in range (A, B+1):
             if i % K == 0:
                 print(i)
@@ -100,5 +105,29 @@ while True:
         for rida in range(1,21):
             print(rida,end=" ")
             print(rida*2.5)
-        print()
+
+    elif valik == "16":
+        for i in range(9):
+            print("0 "*i,i+1," 0" * (8-i),sep="")  
+            
+    elif valik =="17":
+        while True:
+            try:
+                N=int(input("Sissesta arv, millele tahate näe korrutustabeli: "))
+                break
+            except: print("sissesta ainult täisarv")
+        for i in range(1,11):
+            print(f"{N} * {i} = {N*i}")
+
+    elif valik == "22":
+        for i in range(100,201):
+            if i % 17 == 0:
+                print(i)
+
+    elif valik == "18":
+        for i in range(20,51):
+            if i % 3 == 0 and i % 5 != 0:
+                print(i)
+
     else: print("Ülesanne ei leidnud")
+                                                           
