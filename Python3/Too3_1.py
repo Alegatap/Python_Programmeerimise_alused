@@ -1,6 +1,3 @@
-from asyncio.windows_events import NULL
-
-
 while True:
     valik=input("Vali ülesanne: ")
     print()
@@ -30,7 +27,7 @@ while True:
             print("Summa: ", summa)
         except: print("sissesta ainult taisarvud")
         print()
-
+        
     elif valik == "3":
         korrutis=1
         N = 0
@@ -61,13 +58,17 @@ while True:
             print("Negatiiv arvu summa: ", summa)
         except: print("sissesta ainult arvud")
     elif valik=="6":
-        try:
-            N=int(input("Sissesta kui palju numbrid sa tahab sissesta: "))
-            i=0
-            poskogus=0
-            negkogus=0
-            nullkogus=0
-            while i < N:
+        while True:
+            try:
+                N=int(input("Sissesta kui palju numbrid sa tahab sissesta(N > 0): "))
+                if N > 0: break
+            except: print("sissesta ainult taisarv") 
+        i=0
+        poskogus=0
+        negkogus=0
+        nullkogus=0
+        while i < N:
+            try:
                 arv=float(input(f"Sissesta {i+1}. arv: "))
                 if arv < 0:
                     negkogus+=1
@@ -76,9 +77,25 @@ while True:
                 elif arv == 0:
                     nullkogus+=1
                 i+=1
-            print(f"{negkogus} negatiivne arvud,{poskogus} positiivne arvud, {nullkogus} nullid ")
-        except: print("sissesta ainult arvud")
+            except: print("sissesta ainult arvud")
+        print(f"{negkogus} negatiivne arvud,{poskogus} positiivne arvud, {nullkogus} nullid ")
         print()
+    elif valik== "7":
+        while True:
+            try:
+                A=int(input("Sissesta arv A: "))
+                B=int(input("Sissesta arv B: "))
+                K=int(input("Sissesta arv K: "))
+                break
+            except: print("sissesta ainult taisarv") 
+            if A>B:
+                A,B=B,A
+                print("A peab olema väiksem või võrdne B, vahetame need")
+        print(f"Arvud range on [{A},{B}], mis on jagatud {K}-ga")
+        for i in range (A, B+1):
+            if i % K == 0:
+                print(i)
+
     elif valik =="8":
         for rida in range(1,21):
             print(rida,end=" ")
