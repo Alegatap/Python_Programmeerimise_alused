@@ -93,9 +93,9 @@ while True:
                     K=int(input("Sissesta arv K: "))
                 break
             except: print("sissesta ainult taisarv") 
-            if A>B:
-                A,B=B,A
-                print("A peab olema väiksem või võrdne B, vahetame need")
+        if A>B:
+            A,B=B,A
+            print("A peab olema väiksem või võrdne B, vahetame need")
         print(f"Arvud range on [{A},{B}], mis on jagatud {K}-ga: ")
         for i in range (A, B+1):
             if i % K == 0:
