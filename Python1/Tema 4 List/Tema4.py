@@ -51,7 +51,7 @@ import random
 #     print(f"kõik tooted kogu maksavad {kogusumma}€")
 # else: print("ei ostnud midagi")
 hinded = []
-for i in range(random.randint(1,5),random.randint(5,25)):
+for i in range(1,random.randint(5,25)):
     hinded.append(random.randint(1,5))
 print("hindeid: ",len(hinded))
 print("Keskmine: ", round(sum(hinded)/len(hinded),2))
