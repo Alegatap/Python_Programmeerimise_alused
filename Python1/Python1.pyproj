@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>32b60cce-705e-4d82-8c89-a57a4bc3633b</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Tema1\Too1_1.py</StartupFile>
+    <StartupFile>Tema 4 List\Tema4.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -21,6 +21,7 @@
     <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="Tema 4 List\Tema4.py" />
     <Compile Include="Tema1\Python1.py" />
     <Compile Include="Tema1\Too1_1.py" />
     <Compile Include="Tema1\Too1_3.py" />
@@ -28,8 +29,11 @@
     <Compile Include="Tema2\ulesanne2_1.py" />
     <Compile Include="Tema3\Tema3.py" />
     <Compile Include="Tema3\Too3_1.py" />
+    <Compile Include="Tema3\Too3_3.py" />
+    <Compile Include="Tema3\Too_3_2.py" />
   </ItemGroup>
   <ItemGroup>
+    <Folder Include="Tema 4 List\" />
     <Folder Include="Tema3\" />
     <Folder Include="Tema2\" />
     <Folder Include="Tema1\" />
