@@ -3,11 +3,11 @@ while True:
     print()
     valik=input("""Vali ülesanne:
    3.Tärnide lintdiagramm 
-   8.Võrdse pikkusega sõned
+   15.Võrdse pikkusega sõned
    9.Nime kontroll
    Teie valik: """)
     print()
-    if valik =="8":
+    if valik =="15":
         surim=0
         list1=['tamm', 'taevas', 'elevant']
         list2=['a', 'aa', 'aaa', 'aaaa', 'aaaaa']
@@ -25,7 +25,7 @@ while True:
                     i[i.index(sõna)]=sõna+"_"*(surim-len(sõna))
         print(list1,list2,list3)
 
-    elif valik == "9":
+    elif valik == "16":
         thsum=0
         khsum=0
         kh=["b", "d", "g", "h", "j", "k", "l", "m", "n", "p", "r", "s", "t", "v","f","ž","š","z"]                          #kaashäälikud
@@ -51,12 +51,20 @@ while True:
         arvud = [randint(1, 30) for i in range(10)]
         for A in arvud:
             print("*"*A)
-    elif valik == "11":
+
+    elif valik == "5":
         alphabet=["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m","n", "o", "p" ,"q", "r" ,"s", "t", "u", "v", "w" ,"x", "y", "z"]
+        print()
         print(alphabet)
-        for c in range(len(alphabet)+1):
-            alphabet[alphabet.index(c)]=[(alphabet.index(c)+1)*c]
+        for c in range(len(alphabet)):
+            alphabet[c]*=c+1 
         print(alphabet)
+        
+    elif valik == "1":
+        names = ["Anna", "Egor", "Andrei", "Anna", "Aleksei","Peter", "Egor", "Anna"]
+        print(names)
+        unique_names = list(set(names))
+        print(unique_names)
     elif valik == "9":
         tootajad=["Maksim","Egor","Ivan","Dima","Alina","Maria"]
         palk=[]
