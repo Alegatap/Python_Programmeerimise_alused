@@ -2,11 +2,14 @@ from random import *
 while True:
     print()
     valik=input("""Vali ülesanne:
+   1.Kordustega nimed
    3.Tärnide lintdiagramm 
+   5.Inglise tähestik
    15.Võrdse pikkusega sõned
-   9.Nime kontroll
+   16.Nime kontroll
    Teie valik: """)
     print()
+
     if valik =="15":
         surim=0
         list1=['tamm', 'taevas', 'elevant']
@@ -65,7 +68,8 @@ while True:
         print(names)
         unique_names = list(set(names))
         print(unique_names)
-    elif valik == "9":
+
+    elif valik == "9":                                                      #ei ole tehtud praegu
         tootajad=["Maksim","Egor","Ivan","Dima","Alina","Maria"]
         palk=[]
         pass
