@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>32b60cce-705e-4d82-8c89-a57a4bc3633b</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Tema4\Tema4.py</StartupFile>
+    <StartupFile>Tema5\Tema5.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -31,8 +31,12 @@
     <Compile Include="Tema3\Too3_1.py" />
     <Compile Include="Tema3\Too3_3.py" />
     <Compile Include="Tema3\Too_3_2.py" />
+    <Compile Include="Tema4\Too_4_1.py" />
+    <Compile Include="Tema5\Oma_module.py" />
+    <Compile Include="Tema5\Tema5.py" />
   </ItemGroup>
   <ItemGroup>
+    <Folder Include="Tema5\" />
     <Folder Include="Tema4\" />
     <Folder Include="Tema3\" />
     <Folder Include="Tema2\" />
