@@ -34,7 +34,8 @@ while True:
         print(count_vowels("Sõna"))
         print(count_vowels("Inimene"))
         print(count_vowels("aaaaaaaaasddsadmkvxcjuwersdfäöäü"))
-    elif valik == "19":
+
+    elif valik == "19":  #praegu ei ole valmis ja vale kohas
         while True:
             try:
                 arv=int(input("Sissesta teie arv(1-1000): "))
